@@ -1,0 +1,12 @@
+# The original full-size camera photos (~80 MB) stay on your computer.
+# The website uses the smaller copies in images/ instead.
+/*.JPG
+/*.jpg
+/*.JPEG
+/*.jpeg
+/*.HEIC
+
+Thumbs.db
+.DS_Store
+
+.claude/

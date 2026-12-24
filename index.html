@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Above the Clouds, With You</title>
+  <meta name="description" content="Two days in the mountains, 20–21 December 2026. A little gallery of you, and of us." />
+  <meta name="theme-color" content="#f6f1ea" />
+
+  <!-- Social preview (when the link is shared) -->
+  <meta property="og:title" content="Above the Clouds, With You" />
+  <meta property="og:description" content="Two days in the mountains. The best days of my year." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/us/full/img_3198.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤍</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="images/us/full/img_3198.jpg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">An <span>&amp;</span> Khoa</a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#for-you">For you</a>
+      <a href="#us">Us</a>
+      <a href="#letter">Letter</a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__bg" style="background-image:url('images/us/full/img_3198.jpg')"></div>
+    <div class="hero__mist" aria-hidden="true"></div>
+    <canvas class="hero__snow" id="snow" aria-hidden="true"></canvas>
+
+    <div class="hero__content">
+      <p class="eyebrow">20 — 21 · 12 · 2026</p>
+      <h1 class="hero__title">Above the clouds,<br /><em>with you</em></h1>
+      <p class="hero__sub">Two days in the mountains.<br />The best days of my year.</p>
+    </div>
+
+    <a href="#for-you" class="hero__scroll" aria-label="Scroll down">
+      <span>scroll</span>
+      <i></i>
+    </a>
+  </section>
+
+  <!-- ============ CHAPTER I · FOR YOU ============ -->
+  <section class="chapter" id="for-you">
+    <header class="chapter__head reveal">
+      <span class="chapter__num">I</span>
+      <h2 class="chapter__title">For <em>you</em></h2>
+      <p class="chapter__lede">
+        Of everything that happened this year, meeting you was the best part.
+        These are the moments I couldn't stop pointing the camera at you.
+      </p>
+    </header>
+
+    <!-- Filled from script.js (HER list) -->
+    <div class="moments" id="her-gallery"></div>
+  </section>
+
+  <!-- ============ INTERLUDE ============ -->
+  <section class="interlude" aria-label="Interlude">
+    <div class="interlude__bg" style="background-image:url('images/us/full/img_5312.jpg')"></div>
+    <blockquote class="interlude__quote reveal">
+      <p>Even our shadows<br /><em>couldn't keep it a secret.</em></p>
+      <cite>21 · 12 · 15:28</cite>
+    </blockquote>
+  </section>
+
+  <!-- ============ CHAPTER II · US ============ -->
+  <section class="chapter chapter--us" id="us">
+    <header class="chapter__head reveal">
+      <span class="chapter__num">II</span>
+      <h2 class="chapter__title"><em>Us</em></h2>
+      <p class="chapter__lede">
+        Cold hands, warm cheeks, too many selfies,
+        and a kiss on almost every mountain.
+      </p>
+    </header>
+
+    <!-- Filled from script.js (US list) -->
+    <div id="us-gallery"></div>
+  </section>
+
+  <!-- ============ LETTER ============ -->
+  <section class="letter" id="letter">
+    <div class="letter__hearts" id="hearts" aria-hidden="true"></div>
+    <article class="letter__paper reveal">
+      <p class="letter__to">To you,</p>
+      <p>
+        I've had a lot of days this year. Busy ones, tired ones, ordinary ones.
+        But the twentieth and twenty-first of December are the ones I'm keeping.
+      </p>
+      <p>
+        You holding on behind me on the road up. Getting up before sunrise just
+        to stand in the cold above a sea of clouds. Your scarf, your laugh, and
+        that face you make every time I point the camera at you.
+      </p>
+      <p>
+        Thank you for coming with me. Thank you for being you, all the way up
+        there and all the way back down.
+      </p>
+      <p>Wherever we go next, I want to go with you.</p>
+      <p class="letter__sign">Yours, always</p>
+    </article>
+  </section>
+
+  <footer class="footer">
+    <p>An &amp; Khoa · made with love on Christmas Eve, 2026</p>
+    <button class="footer__heart" id="heart-btn" aria-label="Send hearts">♥</button>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lightbox__close" data-lb="close" aria-label="Close">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" data-lb="prev" aria-label="Previous photo">‹</button>
+    <figure class="lightbox__figure">
+      <img id="lb-img" alt="" />
+      <figcaption>
+        <span id="lb-meta"></span>
+        <p id="lb-text"></p>
+      </figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" data-lb="next" aria-label="Next photo">›</button>
+    <span class="lightbox__count" id="lb-count"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
