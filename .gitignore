@@ -10,3 +10,8 @@ Thumbs.db
 .DS_Store
 
 .claude/
+
+# Music files stay local (copyrighted songs must not be published)
+*.m4a
+*.mp3
+*.wav
