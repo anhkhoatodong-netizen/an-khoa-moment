@@ -500,7 +500,14 @@ em { font-style: italic; }
   margin-top: 2.2rem !important;
   text-align: right;
   font-style: italic;
-  font-size: 1.35em;
+  font-size: 1.2em;
+  line-height: 1.5;
+}
+.letter__name {
+  display: inline-block;
+  margin-top: .5rem;
+  font-size: 1.6em;
+  color: var(--rose);
 }
 
 .letter__hearts,
